@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ngopi Santai — Kafe & Co-Working Space</title>
+  <meta name="description" content="Ngopi Santai — Tempat ngopi murah, nyaman, dan cocok buat santai atau kerja dengan WiFi kencang. Pesan sekarang!" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="nav-logo" id="nav-logo">
+        <img src="logo.png" alt="Ngopi Santai Logo" class="logo-img" />
+        <span class="logo-text">Ngopi <span class="accent">Santai</span></span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#about" class="nav-link">Tentang</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimoni</a></li>
+        <li><a href="#contact" class="nav-link">Kontak</a></li>
+      </ul>
+
+      <a href="#menu" class="nav-cta btn btn-primary" id="nav-cta">Pesan Sekarang</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="home">
+    <div class="hero-bg-overlay"></div>
+    <div class="container hero-grid">
+      <div class="hero-content fade-in">
+        <span class="hero-badge">☕ Premium Coffee Experience</span>
+        <h1 class="hero-headline">
+          Ngopi <span class="accent">Santai</span>, Nongkrong Jadi Lebih <span class="accent">Nikmat</span>
+        </h1>
+        <p class="hero-subheadline">
+          Tempat ngopi murah, nyaman, dan cocok buat santai atau kerja dengan WiFi kencang.
+        </p>
+        <div class="hero-buttons">
+          <a href="#menu" class="btn btn-primary btn-lg" id="hero-cta-primary">
+            <span>Pesan Sekarang</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#menu" class="btn btn-secondary btn-lg" id="hero-cta-secondary">
+            <span>Lihat Menu</span>
+          </a>
+        </div>
+      </div>
+      <div class="hero-image fade-in fade-in-delay">
+        <div class="hero-image-wrapper">
+          <img src="hero-cafe.png" alt="Suasana ngopi santai di kafe" />
+          <div class="hero-image-float-card">
+            <span class="float-icon">☕</span>
+            <div>
+              <strong>Best Seller</strong>
+              <small>Cappuccino Gula Aren</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats Bar -->
+    <div class="stats-bar fade-in">
+      <div class="container stats-grid">
+        <div class="stat-item" id="stat-rating">
+          <span class="stat-icon">⭐</span>
+          <div class="stat-info">
+            <span class="stat-number" data-target="4.8">0</span>
+            <span class="stat-label">Rating</span>
+          </div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item" id="stat-cups">
+          <span class="stat-icon">☕</span>
+          <div class="stat-info">
+            <span class="stat-number" data-target="1000">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Cup Terjual</span>
+          </div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item" id="stat-customers">
+          <span class="stat-icon">👥</span>
+          <div class="stat-info">
+            <span class="stat-number" data-target="300">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Pelanggan Tetap</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MENU SECTION ========== -->
+  <section class="section menu-section" id="menu">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-badge">🍵 Menu Kami</span>
+        <h2 class="section-title">Menu <span class="accent">Favorit</span></h2>
+        <p class="section-subtitle">Racikan spesial dari barista terbaik kami, dibuat dengan biji kopi pilihan.</p>
+      </div>
+
+      <div class="menu-tabs fade-in" id="menu-tabs">
+        <button class="menu-tab active" data-category="coffee">☕ Kopi</button>
+        <button class="menu-tab" data-category="non-coffee">🧃 Non-Kopi</button>
+        <button class="menu-tab" data-category="snack">🍰 Snack</button>
+      </div>
+
+      <div class="menu-grid fade-in" id="menu-grid">
+        <!-- Coffee Items -->
+        <div class="menu-card" data-category="coffee">
+          <div class="menu-card-img">
+            <img src="menu-coffee.png" alt="Cappuccino" />
+            <span class="menu-card-badge">Best Seller</span>
+          </div>
+          <div class="menu-card-body">
+            <h3>Cappuccino Gula Aren</h3>
+            <p>Espresso, susu segar, gula aren asli Jawa</p>
+            <div class="menu-card-footer">
+              <span class="menu-price">Rp 22.000</span>
+              <button class="btn btn-sm btn-primary">+ Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="coffee">
+          <div class="menu-card-img">
+            <img src="menu-coffee.png" alt="Es Kopi Susu" />
+            <span class="menu-card-badge hot">Popular</span>
+          </div>
+          <div class="menu-card-body">
+            <h3>Es Kopi Susu</h3>
+            <p>Espresso, susu segar, sirup vanilla homemade</p>
+            <div class="menu-card-footer">
+              <span class="menu-price">Rp 18.000</span>
+              <button class="btn btn-sm btn-primary">+ Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="coffee">
+          <div class="menu-card-img">
+            <img src="menu-coffee.png" alt="Americano" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Americano</h3>
+            <p>Double shot espresso, air panas, clean & bold</p>
+            <div class="menu-card-footer">
+              <span class="menu-price">Rp 15.000</span>
+              <button class="btn btn-sm btn-primary">+ Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="coffee">
+          <div class="menu-card-img">
+            <img src="menu-coffee.png" alt="Latte" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Caffe Latte</h3>
+            <p>Espresso, steamed milk, latte art cantik</p>
+            <div class="menu-card-footer">
+              <span class="menu-price">Rp 25.000</span>
+              <button class="btn btn-sm btn-primary">+ Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Non-Coffee Items -->
+        <div class="menu-card hidden" data-category="non-coffee">
+          <div class="menu-card-img">
+            <img src="menu-coffee.png" alt="Matcha Latte" />
+            <span class="menu-card-badge">Favorit</span>
+          </div>
+          <div class="menu-card-body">
+            <h3>Matcha Latte</h3>
+            <p>Matcha premium Jepang, susu segar, creamy</p>
+            <div class="menu-card-footer">
+              <span class="menu-price">Rp 25.000</span>
+              <button class="btn btn-sm btn-primary">+ Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card hidden" data-category="non-coffee">
+          <div class="menu-card-img">
+            <img src="menu-coffee.png" alt="Coklat Panas" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Coklat Panas</h3>
+            <p>Dark chocolate Belgium, susu hangat, marshmallow</p>
+            <div class="menu-card-footer">
+              <span class="menu-price">Rp 20.000</span>
+              <button class="btn btn-sm btn-primary">+ Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card hidden" data-category="non-coffee">
+          <div class="menu-card-img">
+            <img src="menu-coffee.png" alt="Teh Tarik" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Teh Tarik</h3>
+            <p>Teh hitam premium, creamer, disajikan hangat</p>
+            <div class="menu-card-footer">
+              <span class="menu-price">Rp 15.000</span>
+              <button class="btn btn-sm btn-primary">+ Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card hidden" data-category="non-coffee">
+          <div class="menu-card-img">
+            <img src="menu-coffee.png" alt="Fresh Juice" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Fresh Orange Juice</h3>
+            <p>Jeruk peras segar tanpa gula tambahan</p>
+            <div class="menu-card-footer">
+              <span class="menu-price">Rp 18.000</span>
+              <button class="btn btn-sm btn-primary">+ Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Snack Items -->
+        <div class="menu-card hidden" data-category="snack">
+          <div class="menu-card-img">
+            <img src="menu-coffee.png" alt="Croissant" />
+            <span class="menu-card-badge">New</span>
+          </div>
+          <div class="menu-card-body">
+            <h3>Butter Croissant</h3>
+            <p>Freshly baked, buttery & flaky pastry</p>
+            <div class="menu-card-footer">
+              <span class="menu-price">Rp 20.000</span>
+              <button class="btn btn-sm btn-primary">+ Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card hidden" data-category="snack">
+          <div class="menu-card-img">
+            <img src="menu-coffee.png" alt="Banana Bread" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Banana Bread</h3>
+            <p>Homemade, moist, dengan topping walnut</p>
+            <div class="menu-card-footer">
+              <span class="menu-price">Rp 18.000</span>
+              <button class="btn btn-sm btn-primary">+ Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card hidden" data-category="snack">
+          <div class="menu-card-img">
+            <img src="menu-coffee.png" alt="French Fries" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Truffle Fries</h3>
+            <p>Kentang goreng crispy dengan truffle oil & parmesan</p>
+            <div class="menu-card-footer">
+              <span class="menu-price">Rp 25.000</span>
+              <button class="btn btn-sm btn-primary">+ Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card hidden" data-category="snack">
+          <div class="menu-card-img">
+            <img src="menu-coffee.png" alt="Toast" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Avocado Toast</h3>
+            <p>Roti sourdough, avocado mash, poached egg</p>
+            <div class="menu-card-footer">
+              <span class="menu-price">Rp 30.000</span>
+              <button class="btn btn-sm btn-primary">+ Pesan</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="section about-section" id="about">
+    <div class="container about-grid">
+      <div class="about-image fade-in">
+        <div class="about-image-wrapper">
+          <img src="cafe-interior.png" alt="Interior Ngopi Santai" />
+          <div class="about-experience-badge">
+            <span class="exp-number">3+</span>
+            <span class="exp-text">Tahun Pengalaman</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-content fade-in">
+        <span class="section-badge">🏠 Tentang Kami</span>
+        <h2 class="section-title left">Kenapa Harus <span class="accent">Ngopi Santai</span>?</h2>
+        <p class="about-desc">
+          Ngopi Santai bukan sekadar kedai kopi. Kami adalah tempat di mana kreativitas bertemu kenyamanan. 
+          Dengan suasana yang cozy, WiFi super kencang, dan kopi berkualitas, kami jadi pilihan utama untuk 
+          kamu yang suka nongkrong produktif.
+        </p>
+        <div class="features-list">
+          <div class="feature-item">
+            <span class="feature-icon">📶</span>
+            <div>
+              <strong>WiFi Super Kencang</strong>
+              <p>100 Mbps, stabil untuk kerja & meeting online</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">🔌</span>
+            <div>
+              <strong>Stop Kontak di Setiap Meja</strong>
+              <p>Laptop, HP, tablet — semua bisa di-charge</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">🎵</span>
+            <div>
+              <strong>Musik Lo-Fi & Chill</strong>
+              <p>Alunan musik yang bikin fokus kerja</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">🅿️</span>
+            <div>
+              <strong>Parkir Luas & Gratis</strong>
+              <p>Area parkir motor dan mobil yang aman</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="section testimonial-section" id="testimonials">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-badge">💬 Testimoni</span>
+        <h2 class="section-title">Apa Kata <span class="accent">Mereka</span>?</h2>
+        <p class="section-subtitle">Pendapat pelanggan setia Ngopi Santai tentang pengalaman mereka.</p>
+      </div>
+
+      <div class="testimonial-grid fade-in">
+        <div class="testimonial-card" id="testimonial-1">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">
+            "Tempat paling nyaman buat kerja remote! WiFi kencang, kopi enak, dan suasananya bikin betah seharian. 
+            Harga juga sangat terjangkau."
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AR</div>
+            <div>
+              <strong>Aisyah Rahmawati</strong>
+              <span>Freelancer</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card featured" id="testimonial-2">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">
+            "Cappuccino gula aren-nya juara banget! Sering bawa teman-teman kantor ke sini karena vibe-nya 
+            cozy banget dan menu-menunya affordable."
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">BP</div>
+            <div>
+              <strong>Budi Prasetyo</strong>
+              <span>Software Engineer</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" id="testimonial-3">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">
+            "Perfect buat mahasiswa yang mau ngerjain tugas! Stop kontaknya banyak, tempatnya aesthetic, 
+            dan harga minumannya ramah di kantong."
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">DS</div>
+            <div>
+              <strong>Dina Safitri</strong>
+              <span>Mahasiswa</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA SECTION ========== -->
+  <section class="cta-section" id="cta">
+    <div class="cta-bg-pattern"></div>
+    <div class="container cta-content fade-in">
+      <h2 class="cta-title">Yuk, Ngopi Bareng di <span class="accent">Ngopi Santai!</span></h2>
+      <p class="cta-text">Datang langsung atau pesan online — kami tunggu kamu untuk menikmati secangkir kopi terbaik.</p>
+      <div class="cta-buttons">
+        <a href="#contact" class="btn btn-primary btn-lg" id="cta-order">
+          <span>Pesan Sekarang</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="https://wa.me/6281234567890" class="btn btn-outline btn-lg" id="cta-whatsapp" target="_blank" rel="noopener">
+          <span>💬 WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT / FOOTER ========== -->
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo">
+          <img src="logo.png" alt="Ngopi Santai Logo" class="logo-img" />
+          <span class="logo-text">Ngopi <span class="accent">Santai</span></span>
+        </a>
+        <p class="footer-desc">Tempat nongkrong favorit anak muda. Kopi enak, suasana cozy, WiFi kencang — semua ada di sini!</p>
+        <div class="footer-socials">
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="TikTok">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 0011.14 4.18 6.3 6.3 0 001.54-4.18V8.73a8.19 8.19 0 004.76 1.52v-3.4a4.85 4.85 0 01-1-.16z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Twitter">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>Menu</h4>
+        <ul>
+          <li><a href="#menu">Kopi</a></li>
+          <li><a href="#menu">Non-Kopi</a></li>
+          <li><a href="#menu">Snack</a></li>
+          <li><a href="#menu">Paket Hemat</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>Info</h4>
+        <ul>
+          <li><a href="#about">Tentang Kami</a></li>
+          <li><a href="#testimonials">Testimoni</a></li>
+          <li><a href="#">Karir</a></li>
+          <li><a href="#">Franchise</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Kontak</h4>
+        <ul>
+          <li>📍 Jl. Kopi Nusantara No. 10, Jakarta</li>
+          <li>📞 +62 812-3456-7890</li>
+          <li>✉️ hello@ngopisantai.id</li>
+          <li>🕐 08.00 — 23.00 WIB</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2026 Ngopi Santai. All rights reserved.</p>
+        <p>Made with ☕ & ❤️</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
